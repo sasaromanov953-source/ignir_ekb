@@ -61,6 +61,23 @@ function toast(msg) {
   toast.t = setTimeout(() => t.classList.remove('is-on'), 2200);
 }
 
+// открыть WhatsApp; если браузер заблокировал окно — показать ссылку под формой
+function openWA(text, form) {
+  const url = waLink(text);
+  let w = null;
+  try { w = window.open(url, '_blank'); } catch (e) {}
+  let a = form.querySelector('.wa-go');
+  if (!a) {
+    a = document.createElement('a');
+    a.className = 'btn btn--ghost btn--wide wa-go';
+    a.target = '_blank'; a.rel = 'noopener';
+    a.textContent = 'Открыть WhatsApp с текстом заказа';
+    form.appendChild(a);
+  }
+  a.href = url;
+  if (!w) toast('Нажмите «Открыть WhatsApp» под формой');
+}
+
 function phBox(cls, img, alt) {
   return `<div class="ph ${cls}"><img src="${img}" alt="${alt}" loading="lazy" onerror="this.remove()"></div>`;
 }
@@ -101,8 +118,9 @@ function applyFilter(f) {
 }
 
 /* ===================== корзина ===================== */
-let cart = JSON.parse(localStorage.getItem('ingir_cart') || '{}');
-const saveCart = () => localStorage.setItem('ingir_cart', JSON.stringify(cart));
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem('ingir_cart') || '{}') || {}; } catch (e) {}
+const saveCart = () => { try { localStorage.setItem('ingir_cart', JSON.stringify(cart)); } catch (e) {} };
 
 function renderCart() {
   const ids = Object.keys(cart).filter(id => PRODUCTS.find(p => p.id === id));
@@ -156,7 +174,7 @@ function submitOrder(e) {
   if (f.get('way') === 'Доставка' && f.get('address')) lines.push(`Адрес: ${f.get('address')}`);
   if (f.get('date') || f.get('time')) lines.push(`Когда: ${[f.get('date'), f.get('time')].filter(Boolean).join(', ')}`);
   if (f.get('card')) lines.push(`Текст открытки: ${f.get('card')}`);
-  window.open(waLink(lines.join('\n')), '_blank');
+  openWA(lines.join('\n'), e.target);
 }
 
 /* ===================== ваза с отзывами ===================== */
@@ -305,7 +323,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $('#budgetForm').addEventListener('submit', e => {
     e.preventDefault();
     const f = new FormData(e.target);
-    window.open(waLink(`Здравствуйте! Хочу букет под бюджет.\nБюджет: ${f.get('budget')}\nПовод: ${f.get('reason')}\nОттенки: ${f.get('tone')}`), '_blank');
+    openWA(`Здравствуйте! Хочу букет под бюджет.\nБюджет: ${f.get('budget')}\nПовод: ${f.get('reason')}\nОттенки: ${f.get('tone')}`, e.target);
   });
 
   // мобильное меню

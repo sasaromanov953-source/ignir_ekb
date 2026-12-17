@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Инжир — бутик цветов в центре Екатеринбурга · доставка за 2 часа</title>
+  <meta name="claude:search" content="Сайт-витрина цветочного бутика «Инжир» в Екатеринбурге в нежных пастельных тонах. Можно выбрать букет в каталоге, собрать заказ и отправить его флористу в WhatsApp, подобрать букет под бюджет, посмотреть работы и прочитать отзывы на карточках, растущих из нарисованной вазы. Интернет-магазин цветов, флористика, доставка букетов.">
   <meta name="description" content="Цветочный бутик «Инжир» в ТЦ Европа, Ленина 25. Авторские букеты, монокомпозиции, декор и оформление. Доставка по Екатеринбургу за 2 часа. Пн–вс 9:00–21:00.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -137,7 +138,7 @@
   </div>
   <form class="budget__form" id="budgetForm">
     <label>Бюджет
-      <select name="budget">
+      <select id="b-budget" name="budget">
         <option>до 3 000 ₽</option>
         <option selected>3 000 – 5 000 ₽</option>
         <option>5 000 – 8 000 ₽</option>
@@ -146,7 +147,7 @@
       </select>
     </label>
     <label>Повод
-      <select name="reason">
+      <select id="b-reason" name="reason">
         <option>Без повода, просто порадовать</option>
         <option>День рождения</option>
         <option>Для мужчины</option>
@@ -357,18 +358,18 @@
     <div class="drawer__items" id="cartItems"></div>
     <form class="order-form" id="orderForm">
       <p class="order-form__note">Флорист подтвердит наличие цветов, итоговую стоимость и&nbsp;доставку в&nbsp;WhatsApp.</p>
-      <label>Ваше имя<input name="name" required autocomplete="name"></label>
-      <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+7"></label>
+      <label>Ваше имя<input id="o-name" name="name" required autocomplete="name"></label>
+      <label>Телефон<input id="o-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+7"></label>
       <div class="seg">
         <label><input type="radio" name="way" value="Доставка" checked><span>Доставка</span></label>
         <label><input type="radio" name="way" value="Самовывоз"><span>Самовывоз</span></label>
       </div>
-      <label class="addr">Адрес доставки<input name="address" autocomplete="street-address"></label>
+      <label class="addr">Адрес доставки<input id="o-address" name="address" autocomplete="street-address"></label>
       <div class="row2">
-        <label>Дата<input name="date" type="date"></label>
-        <label>Время<input name="time" type="time"></label>
+        <label>Дата<input id="o-date" name="date" type="date"></label>
+        <label>Время<input id="o-time" name="time" type="time"></label>
       </div>
-      <label>Текст открытки<textarea name="card" rows="2" placeholder="Необязательно"></textarea></label>
+      <label>Текст открытки<textarea id="o-card" name="card" rows="2" placeholder="Необязательно"></textarea></label>
       <button class="btn btn--primary btn--wide" type="submit">Отправить заказ в WhatsApp</button>
     </form>
   </aside>
@@ -389,5 +390,6 @@
 <div class="toast" id="toast" role="status"></div>
 
 <script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
