@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инжир — бутик цветов в центре Екатеринбурга · доставка за 2 часа</title>
+  <meta name="description" content="Цветочный бутик «Инжир» в ТЦ Европа, Ленина 25. Авторские букеты, монокомпозиции, декор и оформление. Доставка по Екатеринбургу за 2 часа. Пн–вс 9:00–21:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23F3DCDC'/%3E%3Cpath d='M32 16c-9 7-14 15-14 23a14 14 0 0 0 28 0c0-8-5-16-14-23z' fill='%23B98A8E'/%3E%3Cpath d='M32 16c3-4 7-6 11-5' stroke='%23839877' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <div class="header__inner">
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a href="#top" class="logo" aria-label="Инжир — на главную">
+      <svg class="logo__fig" viewBox="0 0 40 44" aria-hidden="true">
+        <path d="M20 9c-8 6-13 14-13 21a13 13 0 0 0 26 0c0-7-5-15-13-21z" fill="#E9C6C8" stroke="#B98A8E" stroke-width="1.4"/>
+        <path d="M20 9c0-4 2-7 6-8" stroke="#839877" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <path d="M24 5c4-2 9-1 11 3-4 2-8 1-11-3z" fill="#A9B8A0"/>
+        <path d="M14 31c2 4 6 6 10 5" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round" opacity=".8"/>
+      </svg>
+      <span class="logo__text">инжир<small>цветы · декор</small></span>
+    </a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="#catalog">Каталог</a>
+      <a href="#works">Наши работы</a>
+      <a href="#about">О нас</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a class="header__phone" href="tel:+79049898383">+7 904 989-83-83</a>
+      <button class="cart-btn" aria-label="Открыть заказ">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="cart-btn__count" hidden>0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" aria-label="Мобильное меню">
+    <a href="#catalog">Каталог</a>
+    <a href="#works">Наши работы</a>
+    <a href="#about">О нас</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#delivery">Доставка и оплата</a>
+    <a href="#contacts">Контакты</a>
+    <a class="mobile-nav__phone" href="tel:+79049898383">+7 904 989-83-83</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <h1 class="hero__word" aria-label="Инжир — бутик цветов в Екатеринбурге">ИНЖИР</h1>
+  <p class="hero__script">цветы · декор</p>
+
+  <div class="hero__photo ph ph--arch">
+    <img src="images/ingir_oblozhka_plyush.jpg" alt="Девушка в белом с двумя букетами «Инжир» на фоне плюща" onerror="this.remove()">
+  </div>
+
+  <div class="hero__left">
+    <p class="eyebrow">Бутик цветов в центре ЕКБ</p>
+    <p class="hero__lead">Авторские букеты, композиции и&nbsp;декор&nbsp;— в&nbsp;фирменной упаковке-облаке «буфф».</p>
+    <div class="hero__buttons">
+      <a href="#catalog" class="btn btn--primary">Выбрать букет</a>
+      <a href="#budget" class="btn btn--ghost">Собрать под бюджет</a>
+    </div>
+  </div>
+
+  <ul class="hero__right">
+    <li><b>2 часа</b><span>доставка по Екатеринбургу</span></li>
+    <li><b>9:00–21:00</b><span>ежедневно, без выходных</span></li>
+    <li><b>Ленина, 25</b><span>ТЦ «Европа», 1 этаж</span></li>
+  </ul>
+
+  <svg class="hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 C 240 10, 480 10, 720 60 S 1200 120, 1440 40 L1440 120 L0 120 Z" fill="#FBF6F2"/>
+  </svg>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="features">
+  <div class="feature">
+    <span class="feature__icon">✿</span>
+    <h3>Авторские букеты</h3>
+    <p>Каждый букет собираем вручную, под настроение и&nbsp;повод</p>
+  </div>
+  <div class="feature">
+    <span class="feature__icon">☁</span>
+    <h3>Упаковка «буфф»</h3>
+    <p>Объёмное белое облако из&nbsp;кальки&nbsp;— наш фирменный почерк</p>
+  </div>
+  <div class="feature">
+    <span class="feature__icon">❦</span>
+    <h3>Редкие цветы</h3>
+    <p>Протеи, артишоки, орнитогалум, форзиция&nbsp;— не&nbsp;только классика</p>
+  </div>
+  <div class="feature">
+    <span class="feature__icon">♡</span>
+    <h3>Под ваш бюджет</h3>
+    <p>Назовите сумму&nbsp;— флорист соберёт красивый букет в&nbsp;её&nbsp;пределах</p>
+  </div>
+</section>
+
+<!-- ============ CATALOG ============ -->
+<section class="section catalog" id="catalog">
+  <div class="section__head">
+    <p class="eyebrow">Ассортимент</p>
+    <h2 class="section__title">Каталог букетов</h2>
+    <p class="section__sub">Выберите букет и&nbsp;добавьте в&nbsp;заказ&nbsp;— флорист свяжется с&nbsp;вами, подтвердит наличие цветов и&nbsp;стоимость.</p>
+  </div>
+
+  <div class="filters" role="tablist" aria-label="Категории">
+    <button class="filter is-active" data-filter="all">Все</button>
+    <button class="filter" data-filter="author">Авторские букеты</button>
+    <button class="filter" data-filter="mono">Монобукеты</button>
+    <button class="filter" data-filter="monocomp">Монокомпозиции</button>
+    <button class="filter" data-filter="comp">Композиции</button>
+    <button class="filter" data-filter="season">Сезонное</button>
+  </div>
+
+  <div class="products" id="products"><!-- заполняется из js/main.js --></div>
+</section>
+
+<!-- ============ BUDGET ============ -->
+<section class="budget" id="budget">
+  <div class="budget__text">
+    <p class="eyebrow">Букет под ваш бюджет</p>
+    <h2 class="section__title">Назовите сумму&nbsp;— остальное мы&nbsp;сделаем сами</h2>
+    <p>Так чаще всего и&nbsp;заказывают у&nbsp;нас: «нужен красивый букет на&nbsp;такую-то сумму». Расскажите о&nbsp;поводе и&nbsp;любимых оттенках&nbsp;— флорист подберёт свежие цветы из&nbsp;наличия и&nbsp;пришлёт фото перед отправкой.</p>
+  </div>
+  <form class="budget__form" id="budgetForm">
+    <label>Бюджет
+      <select name="budget">
+        <option>до 3 000 ₽</option>
+        <option selected>3 000 – 5 000 ₽</option>
+        <option>5 000 – 8 000 ₽</option>
+        <option>8 000 – 12 000 ₽</option>
+        <option>от 12 000 ₽</option>
+      </select>
+    </label>
+    <label>Повод
+      <select name="reason">
+        <option>Без повода, просто порадовать</option>
+        <option>День рождения</option>
+        <option>Для мужчины</option>
+        <option>Свидание</option>
+        <option>Свадьба</option>
+        <option>Юбилей</option>
+        <option>Для коллеги</option>
+      </select>
+    </label>
+    <fieldset class="tones">
+      <legend>Оттенки</legend>
+      <label><input type="radio" name="tone" value="белые и кремовые" checked><span style="--c:#F7F1E8">Белые</span></label>
+      <label><input type="radio" name="tone" value="нежно-розовые"><span style="--c:#F1CFD3">Розовые</span></label>
+      <label><input type="radio" name="tone" value="голубые и сиреневые"><span style="--c:#CFD8EA">Голубые</span></label>
+      <label><input type="radio" name="tone" value="бордовые и глубокие"><span style="--c:#8E4A55">Бордо</span></label>
+      <label><input type="radio" name="tone" value="на усмотрение флориста"><span style="--c:#D7E0CF">На ваш вкус</span></label>
+    </fieldset>
+    <button type="submit" class="btn btn--primary btn--wide">Написать флористу в WhatsApp</button>
+  </form>
+</section>
+
+<!-- ============ CATEGORY BANNERS ============ -->
+<section class="banners" aria-label="Направления">
+  <a href="#catalog" class="banner banner--1" data-filter-link="author"><span>Букеты по любому поводу</span></a>
+  <a href="#works" class="banner banner--2"><span>Свадебная флористика</span></a>
+  <a href="#works" class="banner banner--3"><span>Оформление и декор</span></a>
+  <a href="#contacts" class="banner banner--4"><span>Green · комнатные растения</span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="about__photo ph ph--soft">
+    <img src="images/ingir_gipsofila.jpg" alt="Белые цветы с кремовой лентой" onerror="this.remove()">
+  </div>
+  <div class="about__text">
+    <p class="eyebrow">Наша история</p>
+    <h2 class="section__title">С маленького павильона&nbsp;— до&nbsp;бутика в&nbsp;центре города</h2>
+    <p>«Инжир» начинался с&nbsp;крошечного цветочного павильона&nbsp;— с&nbsp;бессонными ночами, верой и&nbsp;мечтами. Мы&nbsp;с&nbsp;самого начала возили экзотические цветы, учились и&nbsp;пробовали, чтобы удивлять вас тем, чего не&nbsp;найти в&nbsp;обычном цветочном.</p>
+    <p>Нас вдохновляют цветы, французская музыка и&nbsp;ваши заказы. А&nbsp;ещё&nbsp;— желание украсить любимый город&nbsp;Е. И&nbsp;эта любовь взаимна.</p>
+    <a href="#catalog" class="btn btn--ghost">Смотреть букеты</a>
+  </div>
+</section>
+
+<!-- ============ WORKS ============ -->
+<section class="section works" id="works">
+  <div class="section__head">
+    <p class="eyebrow">Портфолио</p>
+    <h2 class="section__title">Примеры работ</h2>
+    <p class="section__sub">Свадебные букеты, новогоднее оформление ресторанов и&nbsp;интерьеров, цветочный декор для мероприятий.</p>
+  </div>
+  <div class="works__grid">
+    <figure class="work work--tall ph ph--pink">
+      <img src="images/work_mimoza.jpg" alt="Новогоднее оформление ресторана «Мимоза»" onerror="this.remove()">
+      <figcaption><b>Ресторан «Мимоза»</b><span>новогоднее оформление</span></figcaption>
+    </figure>
+    <figure class="work ph ph--sage">
+      <img src="images/ingir_zelenyj_buket.jpg" alt="Бело-зелёный букет у светлой стены" onerror="this.remove()">
+      <figcaption><b>Бело-зелёный букет</b><span>гортензия, молюцелла, каллы</span></figcaption>
+    </figure>
+    <figure class="work ph ph--cream">
+      <img src="images/work_girlyandy.jpg" alt="Зимние гирлянды под потолком" onerror="this.remove()">
+      <figcaption><b>Зимние гирлянды</b><span>золотисто-белый декор зала</span></figcaption>
+    </figure>
+    <figure class="work work--wide ph ph--lilac">
+      <img src="images/work_svadba.jpg" alt="Свадебный букет" onerror="this.remove()">
+      <figcaption><b>Свадебный букет</b><span>с учётом необычного запроса невесты</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ REVIEWS (VASE) ============ -->
+<section class="section reviews" id="reviews">
+  <div class="section__head">
+    <p class="eyebrow">Отзывы</p>
+    <h2 class="section__title">Букет ваших слов</h2>
+    <p class="section__sub">Нажмите на&nbsp;карточку, чтобы прочитать отзыв целиком.</p>
+  </div>
+
+  <div class="vase-stage" id="vaseStage">
+    <svg class="vase-stage__stems" id="stems" aria-hidden="true"></svg>
+
+    <svg class="vase" id="vase" viewBox="0 0 200 270" aria-hidden="true">
+      <defs>
+        <linearGradient id="vaseBody" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#E7B9BF"/>
+          <stop offset=".35" stop-color="#F6DDE0"/>
+          <stop offset=".7" stop-color="#F1CDD2"/>
+          <stop offset="1" stop-color="#D9A3AA"/>
+        </linearGradient>
+        <linearGradient id="vaseShade" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+          <stop offset="1" stop-color="#B07E84" stop-opacity=".35"/>
+        </linearGradient>
+        <linearGradient id="gold" x1="0" x2="1">
+          <stop offset="0" stop-color="#C9A86A"/><stop offset=".5" stop-color="#EFD9A6"/><stop offset="1" stop-color="#C9A86A"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="100" cy="262" rx="78" ry="7" fill="#B98A8E" opacity=".18"/>
+      <path d="M58 10 Q100 0 142 10 L137 19 C129 25 125 37 127 55 C131 84 197 112 193 174 C189 224 161 250 140 256 L60 256 C39 250 11 224 7 174 C3 112 69 84 73 55 C75 37 71 25 63 19 Z" fill="url(#vaseBody)"/>
+      <path d="M58 10 Q100 0 142 10 L137 19 C129 25 125 37 127 55 C131 84 197 112 193 174 C189 224 161 250 140 256 L60 256 C39 250 11 224 7 174 C3 112 69 84 73 55 C75 37 71 25 63 19 Z" fill="url(#vaseShade)"/>
+      <path d="M58 10 Q100 0 142 10 L139 15 Q100 7 61 15 Z" fill="url(#gold)"/>
+      <!-- роспись: веточка с листьями и бутонами -->
+      <g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".9">
+        <path d="M60 230 C 75 195, 100 170, 140 140"/>
+        <path d="M82 200 c -10 -8 -22 -6 -26 2 c 9 6 19 6 26 -2 z"/>
+        <path d="M100 180 c 4 -12 16 -18 26 -14 c -4 11 -15 17 -26 14 z"/>
+        <path d="M118 160 c -6 -10 -18 -12 -24 -6 c 7 8 17 10 24 6 z"/>
+      </g>
+      <g fill="#fff" opacity=".9">
+        <circle cx="140" cy="140" r="5"/><circle cx="150" cy="148" r="3.5"/><circle cx="133" cy="131" r="3"/>
+        <circle cx="66" cy="222" r="3"/>
+      </g>
+      <g fill="#A9B8A0" opacity=".9">
+        <path d="M82 200 c -10 -8 -22 -6 -26 2 c 9 6 19 6 26 -2 z"/>
+        <path d="M100 180 c 4 -12 16 -18 26 -14 c -4 11 -15 17 -26 14 z"/>
+      </g>
+      <!-- блик стекла -->
+      <path d="M34 140 C 26 170, 30 205, 48 230" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".45"/>
+      <path d="M84 30 L84 60" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+      <!-- лента с бантом -->
+      <path d="M72 44 Q100 52 128 44 L128 52 Q100 60 72 52 Z" fill="#C98A93"/>
+      <path d="M100 50 C 84 34, 64 38, 70 50 C 74 60, 92 56, 100 50 Z" fill="#D69BA3"/>
+      <path d="M100 50 C 116 34, 136 38, 130 50 C 126 60, 108 56, 100 50 Z" fill="#D69BA3"/>
+      <path d="M98 52 C 92 66, 86 80, 80 92 L88 90 L90 98 C 96 84, 100 68, 101 54 Z" fill="#C98A93"/>
+      <path d="M102 52 C 108 66, 114 80, 120 92 L112 90 L110 98 C 104 84, 100 68, 99 54 Z" fill="#C98A93"/>
+      <circle cx="100" cy="51" r="5" fill="#B9767F"/>
+      <path d="M100 72 c -3 -4 -8 -1 -5 3 l5 5 l5 -5 c 3 -4 -2 -7 -5 -3 z" fill="url(#gold)"/>
+    </svg>
+
+    <div class="vase-stage__cards" id="reviewCards"><!-- карточки из js/main.js --></div>
+  </div>
+
+  <p class="reviews__more">Отзывы клиентов из&nbsp;2ГИС · <a href="https://2gis.ru/ekaterinburg/firm/70000001007320021" target="_blank" rel="noopener">читать все отзывы и&nbsp;оставить свой</a></p>
+</section>
+
+<!-- ============ DELIVERY ============ -->
+<section class="section delivery" id="delivery">
+  <div class="section__head">
+    <p class="eyebrow">Доставка и оплата</p>
+    <h2 class="section__title">Привезём, пока цветы ещё пахнут утром</h2>
+  </div>
+  <div class="delivery__grid">
+    <article class="dcard">
+      <span class="dcard__num">01</span>
+      <h3>Доставка за&nbsp;2&nbsp;часа</h3>
+      <p>По&nbsp;Екатеринбургу. Стоимость зависит от&nbsp;района&nbsp;— флорист назовёт её при подтверждении заказа.</p>
+    </article>
+    <article class="dcard">
+      <span class="dcard__num">02</span>
+      <h3>Ко&nbsp;времени</h3>
+      <p>Соберём и&nbsp;доставим букет к&nbsp;назначенному часу&nbsp;— просто укажите время в&nbsp;заказе.</p>
+    </article>
+    <article class="dcard">
+      <span class="dcard__num">03</span>
+      <h3>Открытка к&nbsp;букету</h3>
+      <p>Напишите текст в&nbsp;заказе&nbsp;— мы&nbsp;подпишем открытку от&nbsp;руки и&nbsp;вложим в&nbsp;букет.</p>
+    </article>
+    <article class="dcard">
+      <span class="dcard__num">04</span>
+      <h3>Самовывоз и&nbsp;оплата</h3>
+      <p>Забрать букет можно в&nbsp;бутике в&nbsp;ТЦ&nbsp;«Европа». Способ оплаты флорист согласует с&nbsp;вами при подтверждении.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CONTACTS ============ -->
+<section class="section contacts" id="contacts">
+  <div class="contacts__card">
+    <p class="eyebrow">Контакты</p>
+    <h2 class="section__title">Приходите в&nbsp;гости</h2>
+    <ul class="contacts__list">
+      <li><span>Адрес</span>пр. Ленина, 25, ТЦ&nbsp;«Европа», 1&nbsp;этаж<br><small>вход с&nbsp;ул. Вайнера</small></li>
+      <li><span>Режим</span>ежедневно, 9:00–21:00</li>
+      <li><span>Телефон</span><a href="tel:+79049898383">+7 904 989-83-83</a></li>
+      <li><span>Instagram</span><a href="https://instagram.com/ingir_ekb" target="_blank" rel="noopener">@ingir_ekb</a></li>
+    </ul>
+    <div class="contacts__buttons">
+      <a class="btn btn--primary" href="https://wa.me/79049898383" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <a class="btn btn--ghost" href="https://2gis.ru/ekaterinburg/firm/70000001007320021" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+    </div>
+  </div>
+  <div class="contacts__photo ph ph--sage">
+    <img src="images/ingir_zelenyj_buket.jpg" alt="Букет «Инжир»" onerror="this.remove()">
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__logo">инжир<small>цветы · декор</small></div>
+  <p>Бутик цветов в центре Екатеринбурга · Ленина, 25, ТЦ «Европа»</p>
+  <p class="footer__small">© <span id="year"></span> «Инжир». Фото и букеты — работы наших флористов.</p>
+</footer>
+
+<!-- плавающая кнопка WhatsApp -->
+<a class="wa-float" href="https://wa.me/79049898383" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<!-- корзина / оформление заказа -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__backdrop" data-close></div>
+  <aside class="drawer__panel" role="dialog" aria-label="Ваш заказ">
+    <div class="drawer__head">
+      <h3>Ваш заказ</h3>
+      <button class="icon-btn" data-close aria-label="Закрыть">×</button>
+    </div>
+    <div class="drawer__items" id="cartItems"></div>
+    <form class="order-form" id="orderForm">
+      <p class="order-form__note">Флорист подтвердит наличие цветов, итоговую стоимость и&nbsp;доставку в&nbsp;WhatsApp.</p>
+      <label>Ваше имя<input name="name" required autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+7"></label>
+      <div class="seg">
+        <label><input type="radio" name="way" value="Доставка" checked><span>Доставка</span></label>
+        <label><input type="radio" name="way" value="Самовывоз"><span>Самовывоз</span></label>
+      </div>
+      <label class="addr">Адрес доставки<input name="address" autocomplete="street-address"></label>
+      <div class="row2">
+        <label>Дата<input name="date" type="date"></label>
+        <label>Время<input name="time" type="time"></label>
+      </div>
+      <label>Текст открытки<textarea name="card" rows="2" placeholder="Необязательно"></textarea></label>
+      <button class="btn btn--primary btn--wide" type="submit">Отправить заказ в WhatsApp</button>
+    </form>
+  </aside>
+</div>
+
+<!-- окно отзыва -->
+<div class="modal" id="reviewModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__card" role="dialog" aria-label="Отзыв">
+    <button class="icon-btn modal__close" data-close aria-label="Закрыть">×</button>
+    <div class="modal__stars">★★★★★</div>
+    <blockquote id="modalText"></blockquote>
+    <p class="modal__author" id="modalAuthor"></p>
+    <p class="modal__meta" id="modalMeta"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
